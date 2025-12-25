@@ -1,0 +1,43 @@
+th{
+    border: 2px solid black;
+}
+tr{
+    background-color: aqua;
+}
+td{
+    border: 2px solid black;
+}
+nav{
+    background-color: sandybrown;
+    text-align: center;
+}
+video {
+    width: 500px;
+    height: 200px;
+}
+form{
+    background-color: bisque;
+}
+label{
+    background-color: chartreuse;
+}
+footer{
+    background-color: gold;
+}
+main > p{
+    background-color: gold;
+}
+main > div{
+    border:  solid black;
+    border-style: groove;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    border-color: orangered;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+}
+header > h1{
+    text-align: center;
+}

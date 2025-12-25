@@ -1,0 +1,8 @@
+div :first-child{
+    background-color: yellow;
+    text-decoration-color: red;
+}
+div>p{
+    background-color: blue;
+    text-decoration-color: white;
+}
